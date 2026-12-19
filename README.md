@@ -2,7 +2,7 @@
 
 # Kazi Z. Mostofa
 
-### PhD Researcher · M.S. in ECE · Stochastic Optimization · Energy Market Analysis
+### Doctoral Student · M.S. in ECE · Stochastic Optimization · Energy Market Analysis
 
 [![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-mostofa--zehad.github.io-0D9488?style=for-the-badge&logo=github)](https://mostofa-zehad.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kmzehad-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kmzehad/)
@@ -18,7 +18,7 @@
 
 ## About
 
-I am a PhD researcher in Electrical & Computer Engineering at **Clarkson University** (Potsdam, NY), specializing in optimization and uncertainty modeling for clean energy systems. I recently completed my **M.S. in Electrical & Computer Engineering** at Clarkson University en route to my doctorate. My research integrates **Gaussian copula–based scenario generation**, **probabilistic load forecasting**, and **optimization-based dispatch** for systems operating under uncertainty.
+I am a doctoral student in Electrical & Computer Engineering at **Clarkson University** (Potsdam, NY), specializing in optimization and uncertainty modeling for clean energy systems. I recently completed my **M.S. in Electrical & Computer Engineering** at Clarkson University en route to my doctorate. My research integrates **Gaussian copula–based scenario generation**, **probabilistic load forecasting**, and **optimization-based dispatch** for systems operating under uncertainty.
 
 My first PhD project — completed in collaboration with the **U.S. Department of Energy** and **GE Vernova** — developed a Gaussian-copula-driven stochastic MILP for the Tok School microgrid in Tok, Alaska. The model captured correlated uncertainty across electric load, thermal load, and PV to improve resilience and economic dispatch performance for a CHP-led system in a cold-climate off-grid setting.
 
