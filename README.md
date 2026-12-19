@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kazi Zehad Mostofa
+# Kazi Z. Mostofa
 
 ### PhD Researcher · M.S. ECE '26 · Stochastic Optimization · Energy Market Analysis
 
@@ -22,7 +22,7 @@ I am a PhD researcher in Electrical & Computer Engineering at **Clarkson Univers
 
 My first PhD project — completed in collaboration with the **U.S. Department of Energy** and **GE Vernova** — developed a Gaussian-copula-driven stochastic MILP for the Tok School microgrid in Tok, Alaska. The model captured correlated uncertainty across electric load, thermal load, and PV to improve resilience and economic dispatch performance for a CHP-led system in a cold-climate off-grid setting.
 
-Currently, I am working with **NYISO**, researching how extending the Real-Time Commitment (RTC) look-ahead window from 2.5h (current practice) to 4.0h, 6.0h, and 8.0h affects uplift and production cost in the real-time market, using a synthetic New York grid test bed (1,575 buses, 519 generators) and full DAM/RTC/RTD security-constrained unit commitment and dispatch models built in Python and Gurobi. My work bridges **optimization**, **forecasting**, and **real-world grid implementation** to advance sustainable and efficient energy system design.
+In collaboration with **NYISO**, I also evaluated how extending the Real-Time Commitment (RTC) look-ahead window from 2.5h (current practice) to 4.0h, 6.0h, and 8.0h affects uplift and production cost in the real-time market, using a synthetic New York grid test bed (1,575 buses, 519 generators) and full DAM/RTC/RTD security-constrained unit commitment and dispatch models built in Python and Gurobi. My work bridges **optimization**, **forecasting**, and **real-world grid implementation** to advance sustainable and efficient energy system design.
 
 ---
 
@@ -88,7 +88,7 @@ Currently, I am working with **NYISO**, researching how extending the Real-Time 
 ## Work Experience
 
 ### Graduate Research Assistant — Clarkson University, NY *(Summer 2025 – Present)*
-- Leading NYISO energy market research: copula-based load & wind uncertainty modeling for real-time economic dispatch
+- Completed NYISO energy market research: evaluated extending the RTC look-ahead window on a synthetic New York grid test bed to reduce real-time settlement uplift
 - Completed PhD Project 1 (DOE + GE Vernova): end-to-end stochastic MILP for the Tok School microgrid — Gaussian copula scenarios for correlated electric load, thermal load, and PV; two-stage robust dispatch with CHP heat–electric coupling, SOC dynamics, and degradation-aware BESS cost proxy
 - Benchmarked against deterministic and independence-based baselines using VSS to quantify value of dependence-aware scheduling
 
@@ -187,5 +187,5 @@ python3 -m http.server 8080
 ---
 
 <div align="center">
-  <sub>© 2026 Kazi Zehad Mostofa · Clarkson University · Potsdam, NY, USA</sub>
+  <sub>© 2026 Kazi Z. Mostofa · Clarkson University · Potsdam, NY, USA</sub>
 </div>
