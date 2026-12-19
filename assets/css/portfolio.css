@@ -380,6 +380,11 @@ section {
   max-width: 560px;
   margin-bottom: 2.5rem;
   line-height: 1.8;
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
 }
 
 .hero-actions {
