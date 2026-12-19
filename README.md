@@ -2,7 +2,7 @@
 
 # Kazi Zehad Mostofa
 
-### PhD Researcher · Power Systems · Stochastic Optimization · Energy Market Analysis
+### PhD Researcher · M.S. ECE '26 · Stochastic Optimization · Energy Market Analysis
 
 [![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-mostofa--zehad.github.io-0D9488?style=for-the-badge&logo=github)](https://mostofa-zehad.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kmzehad-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kmzehad/)
@@ -18,11 +18,11 @@
 
 ## About
 
-I am a PhD researcher in Electrical & Computer Engineering at **Clarkson University** (Potsdam, NY), specializing in power systems, stochastic optimization, and energy market modeling. My research integrates **Gaussian copula–based scenario generation**, **probabilistic load forecasting**, and **optimization-based dispatch** for systems operating under uncertainty.
+I am a PhD researcher in Electrical & Computer Engineering at **Clarkson University** (Potsdam, NY), specializing in optimization and uncertainty modeling for clean energy systems. I recently completed my **M.S. in Electrical & Computer Engineering** at Clarkson (Dec 2026) en route to my doctorate. My research integrates **Gaussian copula–based scenario generation**, **probabilistic load forecasting**, and **optimization-based dispatch** for systems operating under uncertainty.
 
 My first PhD project — completed in collaboration with the **U.S. Department of Energy** and **GE Vernova** — developed a Gaussian-copula-driven stochastic MILP for the Tok School microgrid in Tok, Alaska. The model captured correlated uncertainty across electric load, thermal load, and PV to improve resilience and economic dispatch performance for a CHP-led system in a cold-climate off-grid setting.
 
-Currently, I am working on **NYISO energy market analysis**, building copula-based load and wind scenario generators for real-time economic dispatch. My work bridges **optimization**, **forecasting**, and **real-world grid implementation** to advance sustainable and efficient energy system design.
+Currently, I am working with **NYISO**, researching how extending the Real-Time Commitment (RTC) look-ahead window from 2.5h (current practice) to 4.0h, 6.0h, and 8.0h affects uplift and production cost in the real-time market, using a synthetic New York grid test bed (1,575 buses, 519 generators) and full DAM/RTC/RTD security-constrained unit commitment and dispatch models built in Python and Gurobi. My work bridges **optimization**, **forecasting**, and **real-world grid implementation** to advance sustainable and efficient energy system design.
 
 ---
 
@@ -114,6 +114,7 @@ Currently, I am working on **NYISO energy market analysis**, building copula-bas
 | Degree | Institution | Period | Focus |
 |--------|------------|--------|-------|
 | **PhD** — Electrical & Computer Engineering | Clarkson University, Potsdam, NY, USA | 2024 – Present | Stochastic optimization, copula modeling, NYISO market analysis · Advisor: Dr. Leo Yazhou Jiang |
+| **MS** — Electrical & Computer Engineering | Clarkson University, Potsdam, NY, USA | Completed Dec 2026 | Earned en route to the PhD · Power & renewable energy engineering · Advisor: Dr. Leo Yazhou Jiang |
 | **BS** — Electrical & Computer Engineering | University of Malaya, Kuala Lumpur, Malaysia | 2018 – 2022 | Power & energy · FYP: IoT-based solar PV monitoring · Grant: UM Research Grant RMF0423-2021 |
 
 ---
@@ -141,10 +142,6 @@ Formspree      Contact form backend
 
 **Pages:**
 - `index.html` — Full single-page portfolio: Hero · About · Education · Experience · Projects · Skills · Research · Conferences · Leadership · Contact
-- `skills.html` — Technical skills by category + certifications
-- `work.html` — Full work experience timeline
-- `conference.html` — Conference presentations with certificates
-- `generic.html` — Education background detail
 - `project0.html` – `project7.html` — Individual project deep-dives
 
 ---
@@ -180,7 +177,7 @@ python3 -m http.server 8080
 | Google Scholar | [Scholar Profile](https://scholar.google.com/citations?user=7v_fFJYAAAAJ&hl=en) |
 | ORCID | [0000-0001-6263-1922](https://orcid.org/0000-0001-6263-1922) |
 | ResearchGate | [Kazi Mostofa](https://www.researchgate.net/profile/Kazi_Mostofa) |
-| GitHub | [github.com/mostofa-zehad](https://github.com/mostofa-zehad) |
+| GitHub | [github.com/Mostofa-Zehad](https://github.com/Mostofa-Zehad) |
 | Live Site | [mostofa-zehad.github.io](https://mostofa-zehad.github.io) |
 
 *Open to research collaborations, industry partnerships, and academic discussions in power systems, energy markets, and stochastic optimization.*
@@ -190,5 +187,5 @@ python3 -m http.server 8080
 ---
 
 <div align="center">
-  <sub>© 2025 Kazi Zehad Mostofa · Clarkson University · Potsdam, NY, USA</sub>
+  <sub>© 2026 Kazi Zehad Mostofa · Clarkson University · Potsdam, NY, USA</sub>
 </div>
