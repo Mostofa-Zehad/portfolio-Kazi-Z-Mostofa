@@ -113,8 +113,8 @@ In collaboration with **NYISO**, I also evaluated how extending the Real-Time Co
 
 | Degree | Institution | Period | Focus |
 |--------|------------|--------|-------|
-| **PhD** — Electrical & Computer Engineering | Clarkson University, Potsdam, NY, USA | 2024 – Present | Stochastic optimization, copula modeling, NYISO market analysis · Advisor: Dr. Leo Yazhou Jiang |
-| **MS** — Electrical & Computer Engineering | Clarkson University, Potsdam, NY, USA | Completed | Earned en route to the PhD · Power & renewable energy engineering · Advisor: Dr. Leo Yazhou Jiang |
+| **PhD** — Electrical & Computer Engineering | Clarkson University, Potsdam, NY, USA | June 2025 – Present | Stochastic optimization, copula modeling, NYISO market analysis · Advisor: Dr. Leo Yazhou Jiang |
+| **MS** — Electrical & Computer Engineering | Clarkson University, Potsdam, NY, USA | August 2024 – December 2026 | Earned en route to the PhD · Power systems optimization & energy markets · Advisor: Dr. Leo Yazhou Jiang |
 | **BS** — Electrical & Computer Engineering | University of Malaya, Kuala Lumpur, Malaysia | 2018 – 2022 | Power & energy · FYP: IoT-based solar PV monitoring · Grant: UM Research Grant RMF0423-2021 |
 
 ---
