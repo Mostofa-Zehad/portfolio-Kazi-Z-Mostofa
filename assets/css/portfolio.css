@@ -1238,6 +1238,14 @@ footer p {
   padding: 4rem 0;
 }
 
+.project-content p {
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
+}
+
 .project-section {
   margin-bottom: 4rem;
 }
