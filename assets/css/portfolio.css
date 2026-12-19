@@ -861,6 +861,11 @@ section {
   font-size: 0.9rem;
   padding: 0.4rem 0 0.4rem 1.5rem;
   position: relative;
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
 }
 
 .cert-list li::before {
