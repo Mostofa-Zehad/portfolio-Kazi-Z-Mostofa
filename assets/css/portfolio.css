@@ -986,6 +986,13 @@ section {
   margin-bottom: 4rem;
 }
 
+/* Center a lone leftover card in the last row of a 2-column grid */
+#research .pub-grid > .pub-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  max-width: calc(50% - 0.625rem);
+  margin: 0 auto;
+}
+
 .pub-card {
   background: var(--card-bg);
   border: 1px solid var(--border);
@@ -1658,6 +1665,10 @@ details[open] summary::before {
 
   #research .pub-grid {
     grid-template-columns: 1fr;
+  }
+
+  #research .pub-grid > .pub-card:last-child:nth-child(odd) {
+    max-width: none;
   }
 
   .leadership-grid {
