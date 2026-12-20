@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="assets/css/portfolio.css" />
 </head>
 <body>
+  <canvas id="bg-network" aria-hidden="true"></canvas>
+
 
   <!-- Navbar -->
   <nav id="navbar" role="navigation" aria-label="Main navigation">
@@ -82,6 +84,16 @@
             </div>
           </div>
           <div class="hero-photo-wrap fade-in">
+            <svg class="orbit-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="50" y1="50" x2="8" y2="12"></line>
+              <line x1="50" y1="50" x2="94" y2="8"></line>
+              <line x1="50" y1="50" x2="2" y2="84"></line>
+              <line x1="50" y1="50" x2="96" y2="90"></line>
+            </svg>
+            <span class="orbit-node" style="top: 4%; left: -10%;"><span class="orbit-dot"></span>Economic Dispatch</span>
+            <span class="orbit-node" style="top: 0%; right: -16%;"><span class="orbit-dot"></span>NYISO Markets</span>
+            <span class="orbit-node" style="bottom: 8%; left: -14%;"><span class="orbit-dot"></span>Copula Modeling</span>
+            <span class="orbit-node" style="bottom: 2%; right: -12%;"><span class="orbit-dot"></span>Unit Commitment</span>
             <div class="hero-photo-ring">
               <img src="images/profile.jpg" alt="Kazi Z. Mostofa" width="340" height="340" />
             </div>
