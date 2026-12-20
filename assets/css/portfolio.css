@@ -981,7 +981,28 @@ section {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.5rem;
+  overflow: hidden;
   transition: transform var(--transition), border-color var(--transition);
+}
+
+.pub-thumb {
+  display: block;
+  width: calc(100% + 3rem);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: -1.5rem -1.5rem 1.25rem;
+}
+
+.pub-thumb-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% + 3rem);
+  aspect-ratio: 16 / 9;
+  margin: -1.5rem -1.5rem 1.25rem;
+  background: rgba(41, 121, 255, 0.08);
+  color: var(--accent);
+  font-size: 2.2rem;
 }
 
 .pub-card:hover {
